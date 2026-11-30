@@ -1,10 +1,10 @@
 {
   "name": "winnixcasino.net",
   "site_name": "Winnix Casino Canada – 100% Bonus up to CA$500 + 100 FS",
-  "html_head": "<link rel=\"canonical\" href=\"https://winnixcasino.net/\">\n<link rel=\"alternate\" href=\"https://winnixcasino.net/\" hreflang=\"en-CA\">",
+  "html_head": "<meta name=\"google-site-verification\" content=\"_OcgEInHe-unmgHsxRjbK2Cf3I32gJiXz4Pu_alJ6WM\" />\n<link rel=\"canonical\" href=\"https://winnixcasino.net/\">\n<link rel=\"alternate\" href=\"https://winnixcasino.net/\" hreflang=\"en-CA\">",
   "template": "tupchiy",
   "language_code": "en-CA",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -259,8 +259,8 @@
     }
   ],
   "url": "winnixcasino.net",
-  "_generated_at": "2026-11-30T10:43:24.882Z",
+  "_generated_at": "2026-11-30T11:24:56.545Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-30T10:43:25.660Z",
-  "_deploy_trigger": "i3u1r9"
+  "_last_deploy": "2026-11-30T11:24:57.236Z",
+  "_deploy_trigger": "dnm9od"
 }
